@@ -1,0 +1,18 @@
+jmdict.tsv.zst and definitions.tsv.zst are derived from JMdict, names.tsv.zst from JMnedict,
+and kanji.tsv.zst from KANJIDIC2
+(release 3.6.2+20261109214828 of https://github.com/scriptin/jmdict-simplified),
+the property of the Electronic Dictionary Research and Development Group (https://www.edrdg.org/),
+used in conformance with the Group's licence (https://www.edrdg.org/edrdg/licence.html):
+Creative Commons Attribution-ShareAlike 4.0 International (https://creativecommons.org/licenses/by-sa/4.0/).
+
+Compound grammar entries in jmdict.tsv.zst and definitions.tsv.zst are derived from the Japanese
+Functional Expression Dictionary "TSUTSUJI" (version 1.1u, Suguru Matsuyoshi & Satoshi Sato,
+Tokyo University of Technology), Creative Commons Attribution-ShareAlike 4.0 International
+(https://creativecommons.org/licenses/by-sa/4.0/).
+
+Pitch accent data in definitions.tsv.zst is derived from Kanjium (commit 9ebca4589565c696e7c39e089e2e928ad65f678c of
+https://github.com/mifunetoshiro/kanjium), provided by Uros O. (CC BY-SA 4.0).
+
+Kanji component trees in kanji.tsv.zst are derived from KanjiVG (release r20260714 of
+https://github.com/KanjiVG/kanjivg), copyright Ulrich Apel and contributors (http://kanjivg.tagaini.net),
+Creative Commons Attribution-ShareAlike 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
